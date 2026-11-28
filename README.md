@@ -28,7 +28,12 @@ Welcome to my GitHub profile! I'm currently learning backend development and bui
   <!-- 5. Learn Object Oriented Programming in Python --> 
   <a href="https://www.boot.dev/certificates/5990611e-3f33-4557-b885-80281f72a94c"> 
     <img src="https://api.boot.dev/v1/static/certificate/5990611e-3f33-4557-b885-80281f72a94c" alt="Boot.dev Learn Object Oriented Programming in Python Certificate" width="450" /> 
+  </a>  
+  <!-- 6. Build Asteroids using Python and Pygame -->
+  <a href="https://www.boot.dev/certificates/c7b0abec-98d4-48c2-88be-466ec389b68e">
+    <img src="https://api.boot.dev/v1/static/certificate/c7b0abec-98d4-48c2-88be-466ec389b68e" alt="Boot.dev Build Asteroids using Python and Pygame Certificate" width="450" />
   </a>
+
 </p> 
 
 --- 
